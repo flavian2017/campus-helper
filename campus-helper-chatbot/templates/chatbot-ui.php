@@ -1,8 +1,8 @@
-<link href="https://cdn.tailwindcss.com?plugins=forms,container-queries" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+<!-- Floating Button -->
+<button id="campus-chatbot-button" class="material-symbols-outlined">chat</button>
 
-<div id="campus-chatbot" class="relative flex h-[600px] max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden rounded-xl shadow-lg">
+<!-- Chatbot Window -->
+<div id="campus-chatbot" class="relative flex h-[600px] max-w-md flex-col bg-background-light dark:bg-background-dark overflow-hidden rounded-xl shadow-lg">
 
   <!-- Header -->
   <div class="flex items-center p-4 border-b justify-between">
